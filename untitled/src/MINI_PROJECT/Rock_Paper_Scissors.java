@@ -12,6 +12,8 @@ public class Rock_Paper_Scissors {
         String[] choices = {"rock", "paper", "Scissors"};
 
       do{
+          System.out.println("---------------------------------------------------");
+          System.out.println("-----ROCK, PAPER, SCISSORS GAME-----");
           System.out.print("Enter your move(rock. paper, scissors): ");
         playerchoice = sc.next().toLowerCase();
 
